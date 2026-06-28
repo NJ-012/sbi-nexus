@@ -1,0 +1,32 @@
+[
+  {
+    "id": "CONSENT-001",
+    "userId": "demo_user_001",
+    "purpose": "fd_recommendation",
+    "dataPoints": ["transaction_history", "savings_pattern"],
+    "language": "hi",
+    "grantedAt": "2024-12-01T10:00:00Z",
+    "revokedAt": null,
+    "policyVersion": "DPDP-2023-v1.2"
+  },
+  {
+    "id": "CONSENT-002",
+    "userId": "demo_user_001",
+    "purpose": "health_analytics",
+    "dataPoints": ["account_balance", "investment_portfolio", "spending_patterns"],
+    "language": "hi",
+    "grantedAt": "2024-12-05T11:30:00Z",
+    "revokedAt": null,
+    "policyVersion": "DPDP-2023-v1.2"
+  },
+  {
+    "id": "CONSENT-003",
+    "userId": "demo_user_002",
+    "purpose": "loan_eligibility",
+    "dataPoints": ["income_data", "credit_score"],
+    "language": "ta",
+    "grantedAt": "2024-12-10T09:15:00Z",
+    "revokedAt": "2024-12-18T14:00:00Z",
+    "policyVersion": "DPDP-2023-v1.2"
+  }
+]

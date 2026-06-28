@@ -1,0 +1,22 @@
+{
+  "userId": "demo_user_001",
+  "name": "Priya Sharma",
+  "accountNumber": "XXXX-XXXX-4821",
+  "branch": "Mumbai Main Branch",
+  "kycStatus": "verified",
+  "preferredLanguage": "hi",
+  "segments": ["retail", "fd-eligible", "yono-active"],
+  "profile": {
+    "age": 34,
+    "occupation": "Software Engineer",
+    "annualIncome": 1200000,
+    "riskProfile": "moderate",
+    "existingProducts": ["savings-account", "home-loan"]
+  },
+  "healthMetrics": {
+    "savingsRate": 0.18,
+    "idleCash": 40000,
+    "idleDays": 18,
+    "portfolioBalance": 0.72
+  }
+}
